@@ -1,0 +1,24 @@
+Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [username] => admin
+            [role] => admin
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [username] => agent1
+            [role] => 
+        )
+
+    [2] => Array
+        (
+            [id] => 3
+            [username] => agent2
+            [role] => 
+        )
+
+)
